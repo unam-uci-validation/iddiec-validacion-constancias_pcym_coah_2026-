@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema de Validación de Constancias</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#f4f6f8;
+    font-family:Arial, Helvetica, sans-serif;
+    color:#222;
+}
+
+.contenedor{
+    max-width:1000px;
+    margin:20px auto;
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.12);
+}
+
+.encabezado{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.logo{
+    width:120px;
+    max-width:120px;
+    min-width:120px;
+    height:auto;
+    display:block;
+    object-fit:contain;
+}
+
+.titulo{
+    flex:1;
+}
+
+.titulo h1{
+    margin:0;
+    color:#003366;
+    font-size:2.4rem;
+}
+
+.titulo h2{
+    margin:12px 0 0 0;
+    color:#444;
+    font-size:1.1rem;
+    font-weight:normal;
+}
+
+hr{
+    margin:30px 0;
+}
+
+p{
+    line-height:1.7;
+    text-align:left;
+}
+
+.aviso{
+    background:#eef5ff;
+    border-left:5px solid #003366;
+    padding:20px;
+    margin-top:25px;
+}
+
+.aviso strong{
+    display:block;
+    margin-bottom:10px;
+}
+
+.footer{
+    margin-top:40px;
+    text-align:center;
+    color:#666;
+    font-size:0.95rem;
+    line-height:1.6;
+}
+
+.curso{
+    margin-top:20px;
+    font-weight:bold;
+    color:#444;
+}
+
+/* ========================= */
+/* Diseño para teléfonos     */
+/* ========================= */
+
+@media (max-width:768px){
+
+    .contenedor{
+        margin:10px;
+        padding:20px;
+    }
+
+    .encabezado{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .logo{
+        width:90px;
+    }
+
+    .titulo h1{
+        font-size:2rem;
+        line-height:1.2;
+    }
+
+    .titulo h2{
+        font-size:1rem;
+        line-height:1.4;
+    }
+
+    p{
+        text-align:left;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <div class="encabezado">
+
+        <img src="assets/UNAM_logo.png"
+             alt="Universidad Nacional Autónoma de México"
+             class="logo"
+             width="120">
+
+        <div class="titulo">
+
+            <h1>Sistema de Validación de Constancias</h1>
+
+            <h2>
+                Universidad Nacional Autónoma de México<br>
+                Unidad de Coordinación Institucional<br>
+                Área de Proyectos Especiales
+            </h2>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p>
+        Bienvenido al sistema de validación de constancias correspondiente a las acciones de formación continua desarrolladas para el Estado de Coahuila durante el ciclo 2026.
+    </p>
+
+    <p>
+        Este repositorio contiene las fichas electrónicas de validación asociadas a las constancias emitidas para las personas acreditadas en las acciones de formación correspondientes.
+    </p>
+
+    <p>
+        La validación se realiza mediante el código QR incluido en cada constancia. Cada código dirige a una ficha individual que contiene la información necesaria para verificar la autenticidad del documento.
+    </p>
+
+    <div class="aviso">
+
+        <strong>Importante:</strong>
+
+        Si usted llegó a esta página directamente, deberá utilizar el código QR incluido en la constancia para acceder a la ficha específica de validación correspondiente al participante acreditado.
+
+    </div>
+
+    <div class="footer">
+
+        <div class="curso">
+
+            Acción de formación:<br>
+
+            Principios y Prácticas en Derechos Humanos y Educación Inclusiva para construir una Escuela de Igualdad Sustantiva y Cultura de Paz
+
+        </div>
+
+        <br>
+
+        © 2026 · Universidad Nacional Autónoma de México · Unidad de Coordinación Institucional
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
