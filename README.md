@@ -1,4 +1,4 @@
-# iddiec-validacion-constancias_dh_coah_2026
+# iddiec-validacion-constancias_pcym_coah_2026
 Sistema de validación de constancias.
 
 Curso: Fortalecimiento integral del pensamiento científico y matemático a través de metodologías activas y aprendizaje situado en la educación básica.
